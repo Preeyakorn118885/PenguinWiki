@@ -10,7 +10,7 @@ export default function Home() {
       
       <div className="banner-home relative">
         <img
-          src="/public/images/Banner1.png"
+          src="/images/Banner1.png"
           alt=""
         />
         <div className="banner-content">

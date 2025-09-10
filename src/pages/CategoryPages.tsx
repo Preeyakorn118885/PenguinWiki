@@ -6,17 +6,17 @@ const categories = [
     contents: [
       {
         title: "Leonardo Da Vinci",
-        img: "/public/categoryview/Leonardo da Vinci.png",
+        img: "/categoryview/Leonardo da Vinci.png",
         link: "/Content",
       },
        {
         title: "Michel Angelo",
-        img: "/public/categoryview/Michelangelo Buonarroti.png",
+        img: "/categoryview/Michelangelo Buonarroti.png",
         link: "/Content2",
       },
        {
         title: "Vincent Van Goh",
-        img: "/public/categoryview/Vincent van Gogh.png",
+        img: "/categoryview/Vincent van Gogh.png",
         link: "/Content3",
       },
     ]
@@ -27,17 +27,17 @@ const categories = [
     contents:[
       {
         title: "Arthur Conan Doyle",
-        img: "/public/categoryview/Arthur Conan Doyle.png",
+        img: "/categoryview/Arthur Conan Doyle.png",
         link: "/Content7",
       },
       {
         title: "Agatha Christie",
-        img: "/public/categoryview/Agatha Christie.png",
+        img: "/categoryview/Agatha Christie.png",
         link: "/Content8",
       },
       {
         title: "Edogawa Ranpo",
-        img: "/public/categoryview/Edogawa Ranpo.png",
+        img: "/categoryview/Edogawa Ranpo.png",
         link: "/Content9",
       },
 
@@ -49,17 +49,17 @@ const categories = [
     contents:[
       {
         title: "Penguin",
-        img: "/public/img/little_penguin/Blue_Penguin_Kapiti (1).jpg",
+        img: "/img/little_penguin/Blue_Penguin_Kapiti (1).jpg",
         link: "/Content4",
       },
       {
         title: "North Island brown kiwi",
-        img: "/public/img/North_Island_brown_kiwi/500px-Apteryx_mantelli_(AM_LB8581-2).jpg",
+        img: "/img/North_Island_brown_kiwi/500px-Apteryx_mantelli_(AM_LB8581-2).jpg",
         link: "/Content5",
       },
       {
         title: "Tree kangaroo",
-        img: "/public/img/tree_kangaroo/Goodfellow_s_tree-kangaroo_at_Currumbin_Wildlife_Sancturary,_Queensland,_Australia.jpg",
+        img: "/img/tree_kangaroo/Goodfellow_s_tree-kangaroo_at_Currumbin_Wildlife_Sancturary,_Queensland,_Australia.jpg",
         link: "/Content6",
       },
 
